@@ -1,48 +1,32 @@
 # Hi, I'm Smriti 👋
 
-### Final-Year Computer Science Engineering Student | Java & DSA | Software Development
+🎓 Final-year B.Tech Computer Science and Engineering student at Bengal College of Engineering and Technology.
 
-I'm a final-year B.Tech Computer Science and Engineering student at Bengal College of Engineering and Technology, currently focused on building strong software development fundamentals through **Java, Data Structures & Algorithms, and practical projects**.
+I'm interested in **Java backend development** and building practical applications with Spring Boot, databases, and AI-powered tools.
 
-I'm also exploring **AI/RAG-based applications** and expanding my understanding of backend and cloud technologies.
+## Tech Stack
 
-### 🛠️ Technical Skills
+- **Languages:** Java, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Security, REST APIs
+- **Databases:** PostgreSQL, MySQL
+- **AI & Search:** Retrieval-Augmented Generation (RAG), pgvector, Ollama
+- **Tools:** Git, GitHub, Maven, Swagger/OpenAPI
 
-* **Languages:** Java, Python, JavaScript, SQL
-* **DSA:** Data Structures, Algorithms, Problem Solving, Complexity Analysis
-* **Web:** HTML5, CSS3, JavaScript, REST APIs
-* **Core:** Object-Oriented Programming
-* **Tools:** Git, GitHub, VS Code
-* **Currently exploring:** Backend Development, Cloud Technologies, AI/RAG
+## Featured Project
 
-### 🚀 Featured Projects
+### [CampusQuery Engine](https://github.com/hii-dims/CampusQuery-Engine)
 
-* **University Knowledge Assistant**
-  A Java-based RAG application designed to retrieve relevant information from university-related documents and provide grounded responses.
+An AI-powered university knowledge assistant built with Spring Boot, PostgreSQL, pgvector, and Ollama.
 
-* **Meal Finder App**
-  A responsive web application using JavaScript and REST APIs to search for meals and display recipe information.
+- Answers academic questions using university documents and RAG.
+- Supports semantic document search and source-grounded responses.
+- Includes role-based access for students, faculty, and admins.
+- Runs AI inference locally using Ollama.
 
-* **Expense Tracker**
-  A JavaScript-based application for managing income and expenses with persistent data using Local Storage.
+## Portfolio
 
-### 💻 Problem Solving
-
-I regularly practice Data Structures & Algorithms using **Java**, focusing on writing efficient solutions and improving time and space complexity.
-
-**LeetCode:** [doting_dimpi](https://leetcode.com/u/doting_dimpi/)
-
-### 🤖 Beyond Software
-
-Former Organiser & Coordinator at **Robonixx – Robotics Club, BCET**, where I worked on robotics projects involving Arduino, sensors, actuators, hardware integration, and automation.
-
-### 📚 Currently Learning
-
-* Advanced Data Structures & Algorithms
-* Backend Development
-* Cloud Technologies
-* AI and Retrieval-Augmented Generation
+🌐 [Visit my 3D Portfolio](https://smriti-3d-portfolio.vercel.app/)
 
 ---
 
-*Always learning, building, and improving.*
+I'm currently strengthening my backend development skills and building practical software projects.
